@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dyl Padaran Ambe Munjo - Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc; /* Tailwind's gray-50 */
+            color: #1f2937; /* Tailwind's gray-800 */
+        }
+        .section-title {
+            position: relative;
+            display: inline-block;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+        .section-title::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 50%;
+            height: 3px;
+            background-color: #3b82f6; /* Tailwind's blue-500 */
+            border-radius: 9999px;
+        }
+        .card {
+            background-color: #ffffff;
+            border-radius: 0.75rem; /* rounded-xl */
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06); /* shadow-md */
+            padding: 1.5rem;
+        }
+        .exp-item {
+            display: flex;
+            margin-bottom: 1.5rem;
+        }
+        .exp-dot {
+            width: 1rem;
+            height: 1rem;
+            background-color: #3b82f6; /* Tailwind's blue-500 */
+            border-radius: 9999px; /* rounded-full */
+            margin-right: 1rem;
+            flex-shrink: 0;
+            margin-top: 0.25rem;
+        }
+        .exp-line {
+            width: 2px;
+            background-color: #e5e7eb; /* Tailwind's gray-200 */
+            margin-left: 0.4375rem; /* Center the line */
+            height: calc(100% - 1rem); /* Adjust height to connect dots */
+        }
+        .exp-content {
+            flex-grow: 1;
+        }
+    </style>
+</head>
+<body class="antialiased">
+    <div class="container mx-auto p-4 md:p-8 max-w-4xl">
+
+        <!-- Header/About Section -->
+        <header class="bg-gradient-to-r from-blue-600 to-blue-800 text-white p-8 rounded-xl shadow-lg mb-8 text-center md:flex md:items-center md:text-left">
+            <div class="flex-shrink-0 mx-auto md:mx-0 md:mr-6 mb-4 md:mb-0">
+                <!-- Placeholder for Image 1 -->
+                <!-- <img src="https://placehold.co/120x120/a8c7fa/2e75f1?text=DPAM" alt="Dyl Padaran Ambe Munjo" class="rounded-full border-4 border-white w-32 h-32 object-cover"> -->
+                <img src="./dyl.jpg" alt="Dyl Padaran Ambe Munjo" class="rounded-full border-4 border-white w-32 h-32 object-cover">
+            </div>
+            <div>
+                <h1 class="text-4xl font-extrabold mb-2">Dyl Padaran Ambe Munjo</h1>
+                <p class="text-xl font-medium mb-1">Software Engineer</p>
+                <p class="text-md mb-4">"Like to try new things"</p>
+                <div class="flex flex-wrap justify-center md:justify-start gap-x-4 gap-y-2 text-sm">
+                    <a href="mailto:dylpadaran77@gmail.com" class="hover:underline flex items-center">
+                        <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"></path><path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"></path></svg>
+                        dylpadaran77@gmail.com
+                    </a>
+                    <span class="flex items-center">
+                        <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"></path></svg>
+                        Limbe-Buea, Cameroon
+                    </span>
+                    <span class="flex items-center">
+                        <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M2 3a1 1 0 00-1 1v1a1 1 0 001 1h1m4-1H4a1 1 0 00-1 1v2.586a1 1 0 00.293.707l1.414 1.414a1 1 0 00.707.293h3.414A1 1 0 009 13.414l1.414-1.414a1 1 0 00.293-.707V9a1 1 0 00-1-1h-1M11 5h2.586a1 1 0 01.707.293l1.414 1.414a1 1 0 01.293.707V12h-1M9 15H1.5M11 15h7.5M13 17H12.5M16 17h-.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+                        678918275
+                    </span>
+                    <a href="https://github.com/Dyl777" target="_blank" class="hover:underline flex items-center">
+                        <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10 0C4.477 0 0 4.484 0 10.017c0 4.417 2.865 8.164 6.839 9.48.5.092.682-.217.682-.483 0-.237-.008-.867-.013-1.702-2.782.603-3.37-.82-3.37-.82-.454-1.15-.185-1.465-.185-1.465-.908-.619.069-.606.069-.606 1.004.07 1.531 1.032 1.531 1.032.892 1.529 2.341 1.088 2.91.831.091-.644.351-1.088.636-1.338-2.22-.253-4.555-1.115-4.555-4.945 0-1.091.39-1.984 1.029-2.682-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.023A9.553 9.553 0 0110 4.877c.85.004 1.705.115 2.504.337 1.909-1.293 2.747-1.023 2.747-1.023.546 1.378.202 2.397.099 2.65.64.698 1.028 1.591 1.028 2.682 0 3.839-2.339 4.685-4.568 4.935.359.307.678.915.678 1.846 0 1.334-.012 2.41-.012 2.727 0 .268.18.579.688.481C17.135 18.17 20 14.414 20 10.017 20 4.484 15.522 0 10 0z" clip-rule="evenodd"></path></svg>
+                        Github: Dyl777
+                    </a>
+                    <a href="https://linkedin.com/in/DylPadaran" target="_blank" class="hover:underline flex items-center">
+                        <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M16.338 16.338H13.5V12.92c0-.8-.014-1.838-1.118-1.838-1.121 0-1.296.873-1.296 1.78v3.476H8.338V8.75h2.616v1.205h.037c.36-.683 1.24-1.401 2.58-1.401 2.766 0 3.284 1.815 3.284 4.177v4.612h-.001zM4.685 6.71a2.035 2.035 0 01-2.036-2.036c0-1.123.913-2.035 2.036-2.035 1.122 0 2.035.912 2.035 2.035 0 1.123-.913 2.036-2.035 2.036zM5.998 8.75H3.37V16.338H5.998V8.75z" clip-rule="evenodd"></path></svg>
+                        Dyl Padaran
+                    </a>
+                </div>
+            </div>
+        </header>
+
+        <!-- Skills Section -->
+        <section class="mb-8 card">
+            <h2 class="text-2xl font-semibold section-title">Skills</h2>
+            <div class="flex flex-wrap gap-2">
+                <span class="bg-blue-100 text-blue-800 text-sm font-medium px-3 py-1 rounded-full">C/C++/LLVM Toolchain & Build Tools</span>
+                <span class="bg-blue-100 text-blue-800 text-sm font-medium px-3 py-1 rounded-full">Mobile Development with Flutter</span>
+                <span class="bg-blue-100 text-blue-800 text-sm font-medium px-3 py-1 rounded-full">Data Engineer with Huawei Cloud</span>
+                <span class="bg-blue-100 text-blue-800 text-sm font-medium px-3 py-1 rounded-full">Web Developer with Laravel/ReactJs</span>
+                <span class="bg-blue-100 text-blue-800 text-sm font-medium px-3 py-1 rounded-full">Desktop Dev with Tauri JS</span>
+                <span class="bg-blue-100 text-blue-800 text-sm font-medium px-3 py-1 rounded-full">IoT with ESP32 & Arduino Cloud</span>
+                <span class="bg-blue-100 text-blue-800 text-sm font-medium px-3 py-1 rounded-full">Wordpress Dev</span>
+                <span class="bg-blue-100 text-blue-800 text-sm font-medium px-3 py-1 rounded-full">Data Scraping Pipelines</span>
+                <span class="bg-blue-100 text-blue-800 text-sm font-medium px-3 py-1 rounded-full">C# Developer with Blazor</span>
+                <span class="bg-blue-100 text-blue-800 text-sm font-medium px-3 py-1 rounded-full">PowerPoints & Project Presentation</span>
+                <span class="bg-blue-100 text-blue-800 text-sm font-medium px-3 py-1 rounded-full">Java, Go, Rust</span>
+                <span class="bg-blue-100 text-blue-800 text-sm font-medium px-3 py-1 rounded-full">DevOps tools</span>
+                <span class="bg-blue-100 text-blue-800 text-sm font-medium px-3 py-1 rounded-full">NLP & ML Models</span>
+            </div>
+        </section>
+
+        <!-- Work Experience & Projects Section -->
+        <section class="mb-8 card">
+            <h2 class="text-2xl font-semibold section-title">Work Experience & Projects</h2>
+            <div class="relative pl-4">
+                <div class="absolute left-0 top-0 bottom-0 w-1 flex flex-col items-center">
+                    <div class="exp-dot"></div>
+                    <div class="exp-line flex-grow"></div>
+                    <div class="exp-dot"></div>
+                    <div class="exp-line flex-grow"></div>
+                    <div class="exp-dot"></div>
+                    <div class="exp-line flex-grow"></div>
+                    <div class="exp-dot"></div>
+                    <div class="exp-line flex-grow"></div>
+                    <div class="exp-dot"></div>
+                    <div class="exp-line flex-grow"></div>
+                    <div class="exp-dot"></div>
+                    <div class="exp-line flex-grow"></div>
+                    <div class="exp-dot"></div>
+                    <div class="exp-line flex-grow"></div>
+                    <div class="exp-dot"></div>
+                </div>
+
+                <!-- Disaster Management Application -->
+                <div class="exp-item ml-8">
+                    <div class="exp-content">
+                        <h3 class="text-xl font-medium">Disaster Management Application</h3>
+                        <p class="text-gray-600 mb-1">Community Developed | SouthWest, Cameroon | 2023</p>
+                        <ul class="list-disc list-inside text-gray-700">
+                            <li>Mobile application to manage and alert natural disaster occurrence and supply emergency kits.</li>
+                            <li>Flutter Development, Web Scraping Workflow Pipeline using Python.</li>
+                            <li>Restful APIs, AVD Manager Platform & Commandline Utilities.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- IoT Training Program -->
+                <div class="exp-item ml-8">
+                    <div class="exp-content">
+                        <h3 class="text-xl font-medium">IoT Training Program</h3>
+                        <p class="text-gray-600 mb-1">Beginner's Prerequisite on IoTs (2 months) | Nervtek | SouthWest, Cameroon | May 2023</p>
+                        <ul class="list-disc list-inside text-gray-700">
+                            <li>Arduino Cloud, ESP32, MicroC.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Java Backend Developer - School Medickare Project -->
+                <div class="exp-item ml-8">
+                    <div class="exp-content">
+                        <h3 class="text-xl font-medium">Java Backend Developer - School Medickare Project</h3>
+                        <p class="text-gray-600 mb-1">SouthWest, Cameroon | Jan-April 2024</p>
+                        <ul class="list-disc list-inside text-gray-700">
+                            <li>Full-on Java Desktop application built using Maven, Swing UI to accommodate increasing hospital booking queues.</li>
+                            <li>Agile Development & SDLC, Java & SwingUI.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- ReactJs Backend Developer - Unity Community Group -->
+                <div class="exp-item ml-8">
+                    <div class="exp-content">
+                        <h3 class="text-xl font-medium">ReactJs Backend Developer - Unity Community Group</h3>
+                        <p class="text-gray-600 mb-1">SouthWest, Cameroon | March-June 2024</p>
+                        <ul class="list-disc list-inside text-gray-700">
+                            <li>Group of developers that build software that impacts.</li>
+                            <li>MongoDB, NoSQL databases, ReactJS.</li>
+                            <li>PWA Application Conversions.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Hobbyist Game Engine DIY -->
+                <div class="exp-item ml-8">
+                    <div class="exp-content">
+                        <h3 class="text-xl font-medium">Hobbyist Game Engine DIY</h3>
+                        <p class="text-gray-600 mb-1">C/C++ & Lua Prebuilds | Limbe, Cameroon | June-August 2024</p>
+                        <ul class="list-disc list-inside text-gray-700">
+                            <li>Building a bare game engine in C/C++ and Graphics Programming with OpenGL.</li>
+                            <li>Graphics and Computer Rendering Theoretics, System Design Patterns & Graphics Programming with OpenGL.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- GPT-2 & Modern LLM techniques -->
+                <div class="exp-item ml-8">
+                    <div class="exp-content">
+                        <h3 class="text-xl font-medium">GPT-2 & Modern LLM techniques</h3>
+                        <p class="text-gray-600 mb-1">Python/C++ Developer | Limbe, Cameroon | July-August 2024</p>
+                        <ul class="list-disc list-inside text-gray-700">
+                            <li>Project built from participation with GDSC Limbe and knowledge on Modern NLP techniques.</li>
+                            <li>Implementation of the transformer architecture, tokeniser.</li>
+                            <li>In-depth workings of LLM & Applying RL for RLHF.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- C# Developer Intern - PANUS -->
+                <div class="exp-item ml-8">
+                    <div class="exp-content">
+                        <h3 class="text-xl font-medium">C# Developer Intern</h3>
+                        <p class="text-gray-600 mb-1">PANUS | SouthWest, Cameroon</p>
+                        <ul class="list-disc list-inside text-gray-700">
+                            <li>Building Desktop and Application software with C# Development Toolchain.</li>
+                            <li>Serialisation, Blazor C# Web framework, LAN (Local Area Network) Configurations.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Data Engineer - School Mobile Fraud Detection Pipelines -->
+                <div class="exp-item ml-8">
+                    <div class="exp-content">
+                        <h3 class="text-xl font-medium">Data Engineer - School Mobile Fraud Detection Pipelines</h3>
+                        <p class="text-gray-600 mb-1">SouthWest, Cameroon | Jan-March 2025</p>
+                        <ul class="list-disc list-inside text-gray-700">
+                            <li>Building a Datawarehouse for Mobile Money related transactions for fraud detection using anomaly ML Techniques.</li>
+                            <li>AWS, PostgresSQL, PySpark, Data Analytics, Cleaning, Preprocessing Pipelines.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Huawei ICT Nationals-Regionals -->
+                <div class="exp-item ml-8">
+                    <div class="exp-content">
+                        <h3 class="text-xl font-medium">Huawei ICT Nationals-Regionals</h3>
+                        <p class="text-gray-600 mb-1">Huawei ICT Competition | Buea-Douala, Cameroon | March 2025</p>
+                        <ul class="list-disc list-inside text-gray-700">
+                            <li>Using the Huawei Cloud Platform to run and build ML models and run quantised models using ModelArts, Huawei Cloud Services.</li>
+                            <li>Cloud Services and Utilities such as Load Balancers, MRS, ModelArts.</li>
+                            <li>AI theoretics with Mindspore, BigData infrastructures.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Law-Based RAG application using Gemini -->
+                <div class="exp-item ml-8">
+                    <div class="exp-content">
+                        <h3 class="text-xl font-medium">Law-Based RAG Application</h3>
+                        <p class="text-gray-600 mb-1">Freelanced Project | <a href="https://github.com/Dyl777/LawRAGApplication" target="_blank" class="text-blue-600 hover:underline">GitHub</a></p>
+                        <ul class="list-disc list-inside text-gray-700">
+                            <li>Built a freelanced Law-Based RAG application using Gemini, with a Flutter frontend.</li>
+                            <li>Included a process for scanning law documents into text using Tesseract to optimize token usage.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Solar Irradiance Prediction -->
+                <div class="exp-item ml-8">
+                    <div class="exp-content">
+                        <h3 class="text-xl font-medium">Solar Irradiance Prediction Model</h3>
+                        <p class="text-gray-600 mb-1">Final Semester Project | <a href="https://github.com/Dyl777/SolarIrradiance.git" target="_blank" class="text-blue-600 hover:underline">GitHub</a></p>
+                        <ul class="list-disc list-inside text-gray-700">
+                            <li>Implemented an algorithm for solar irradiance prediction based on four region-specific datasets, outperforming multiple models.</li>
+                            <li>Model size approx. 78M, suitable for low-level devices.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Mobile Transaction Fraud Detection System -->
+                <div class="exp-item ml-8">
+                    <div class="exp-content">
+                        <h3 class="text-xl font-medium">Mobile Transaction Fraud Detection System</h3>
+                        <p class="text-gray-600 mb-1">Fraud Detection System | <a href="https://github.com/Dyl777/MobileTransactionFraudDetectionSystem.git" target="_blank" class="text-blue-600 hover:underline">GitHub</a></p>
+                        <ul class="list-disc list-inside text-gray-700">
+                            <li>Developed data engineering pipelines to aggregate data from social media, bank logs, and mobile transaction logs.</li>
+                            <li>Used IsolationForest and DBSCAN for feature extraction and scikit-learn for training.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- JCIAPlumDetection (AIMS Cameroon Project) -->
+                <div class="exp-item ml-8">
+                    <div class="exp-content">
+                        <h3 class="text-xl font-medium">ML/DL Classification Model (AIMS Cameroon Project)</h3>
+                        <p class="text-gray-600 mb-1">AIMS Cameroon | <a href="https://github.com/Dyl777/JCIAPlumDetection" target="_blank" class="text-blue-600 hover:underline">GitHub</a></p>
+                        <ul class="list-disc list-inside text-gray-700">
+                            <li>Implemented an ML/DL classification model, exploring the SWE-Optimiser and limitations of fine-tuning small models.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section class="mb-8 card">
+            <h2 class="text-2xl font-semibold section-title">Education</h2>
+            <div class="space-y-4">
+                <div>
+                    <h3 class="text-xl font-medium">Computer Engineering Degree (Level 400)</h3>
+                    <p class="text-gray-600">Faculty of Engineering and Technology, University of Buea</p>
+                    <p class="text-gray-600">Buea, Cameroon | 2022-2026</p>
+                    <ul class="list-disc list-inside text-gray-700">
+                        <li>Computer Architecture, Software Design and Principles, SDLC, MicroControllers.</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-medium">Advanced Level GCE Certificate</h3>
+                    <p class="text-gray-600">INTEG Bilingual College, Akwa</p>
+                    <p class="text-gray-600">Akwa, Douala, Littoral | 2021-2022</p>
+                    <ul class="list-disc list-inside text-gray-700">
+                        <li>Physics, Chemistry, Biology, Maths+MathsMechanics.</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-medium">Ordinary Level GCE Certificate</h3>
+                    <p class="text-gray-600">INTEG Bilingual College, Akwa</p>
+                    <p class="text-gray-600">Akwa, Douala, Littoral | 2019-2020</p>
+                    <ul class="list-disc list-inside text-gray-700">
+                        <li>STEM Basics.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certificates Section -->
+        <section class="mb-8 card">
+            <h2 class="text-2xl font-semibold section-title">Certificates</h2>
+            <ul class="list-disc list-inside text-gray-700 space-y-2">
+                <li>Huawei AI Certification (HCIP ongoing) - 2025</li>
+                <li>Huawei Cloud Services (HCIA-HCIP ongoing) - 2025</li>
+                <li>Huawei DataCom (Networking) (HCIA ongoing) - 2025</li>
+                <li>Reinforcement Learning, Online Stanford University Lectures - 2024</li>
+                <li>ML Basics, MLOps FreeCodeCamp - 2024</li>
+                <li>MIT series on LLMs by Ava Soleimany</li>
+                <li>Stanford Reinforcement Learning series (REINFORCE, Q-learning, Double Q-learning, MonteCarlo, Offline/Online Policy learning, TD learning, DQNs, Imitation learning, Reward shaping, Inverse RL, DAGGER, Apprenticeship learning)</li>
+            </ul>
+        </section>
+
+        <!-- Research & Interests Section -->
+        <section class="mb-8 card">
+            <h2 class="text-2xl font-semibold section-title">Research & Interests</h2>
+            <div class="space-y-4 text-gray-700">
+                <p>My interests are in <strong class="text-blue-700">NLP</strong> and optimizing or running <strong class="text-blue-700">ML models on low-resource computing</strong>.</p>
+                <p>I have explored various aspects of <strong class="text-blue-700">linear algebra libraries, computational graphs</strong>, and used tools like <code class="bg-gray-100 p-1 rounded-md text-sm">Eigen</code>, <code class="bg-gray-100 p-1 rounded-md text-sm">BLAS kernels</code>, <code class="bg-gray-100 p-1 rounded-md text-sm">SIMD parallelism</code>, <code class="bg-gray-100 p-1 rounded-md text-sm">MPI</code>, and <code class="bg-gray-100 p-1 rounded-md text-sm">SYCL</code> to train DL models. I also developed a small linear algebra library with tensor support.</p>
+                <p>My <strong class="text-blue-700">Huawei bootcamp</strong> experience covered <strong class="text-blue-700">AI (ML, Speech, Image, NLP, Modern LLM)</strong>, <strong class="text-blue-700">BigData (Kafka, Hadoop, Spark)</strong>, and <strong class="text-blue-700">Cloud (HuaweiCloud)</strong>, including hands-on work with TensorFlow, PyTorch, and MindSpore.</p>
+                <h3 class="text-xl font-medium mt-4">Research Ideas:</h3>
+                <ul class="list-disc list-inside space-y-2">
+                    <li><strong class="text-blue-700">Stochastic Deep Learning:</strong> Investigating how models can learn tasks that are truly non-differentiable, moving beyond implicit capabilities.</li>
+                    <li><strong class="text-blue-700">Cameroonian Language Datasets:</strong> Gathering speech data for native Cameroonian languages to fine-tune models using <code class="bg-gray-100 p-1 rounded-md text-sm">RAG</code> or train from scratch, focusing on <code class="bg-gray-100 p-1 rounded-md text-sm">MHSA</code> for scaling.</li>
+                    <li>Studied <code class="bg-gray-100 p-1 rounded-md text-sm">ggml.cpp</code>, <code class="bg-gray-100 p-1 rounded-md text-sm">BITNET.cpp</code>, the <code class="bg-gray-100 p-1 rounded-md text-sm">.gguf quantization format</code>, and <code class="bg-gray-100 p-1 rounded-md text-sm">ONNX runtime</code> for quantized model implementation.</li>
+                    <li>Applying <strong class="text-blue-700">Reasoning Trees</strong> in Reinforcement Learning to explicitly encode state–action trajectories as structured search graphs, aligning more naturally with RL algorithms.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Languages Section -->
+        <section class="mb-8 card">
+            <h2 class="text-2xl font-semibold section-title">Languages</h2>
+            <div class="flex flex-wrap gap-4 text-gray-700">
+                <p><strong>English:</strong> 99%</p>
+                <p><strong>French:</strong> 20%</p>
+            </div>
+        </section>
+
+    </div>
+</body>
+</html>
